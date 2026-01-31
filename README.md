@@ -45,7 +45,7 @@ A personal website created using HTML to showcase profile and projects.
 ## 📫 Connect With Me
 
 - 📧 Email: devapriyac988@gmail.com  
-- 💼 LinkedIn: https://linkedin.com/in/yourprofile  
+- 💼 LinkedIn: https://www.linkedin.com/in/devapriya-c-77931532b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
 
 ---
 
